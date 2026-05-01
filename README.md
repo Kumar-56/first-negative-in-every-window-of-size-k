@@ -1,0 +1,1 @@
+# first-negative-in-every-window-of-size-k
